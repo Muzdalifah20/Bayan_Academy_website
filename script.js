@@ -1,4 +1,4 @@
-const WHATSAPP_NUMBER = "00201520107142";
+const WHATSAPP_NUMBER = "201520107142";
 
 const menuToggle = document.querySelector("#menuToggle");
 const siteNav = document.querySelector("#siteNav");
