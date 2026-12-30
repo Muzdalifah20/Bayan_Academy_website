@@ -9,6 +9,7 @@ function closeMenu() {
   menuToggle?.setAttribute("aria-expanded", "false");
   menuToggle?.setAttribute("aria-label", "فتح القائمة");
   document.body.classList.remove("menu-open");
+  bodyScrollLockUpgrade.enableBodyScroll(siteNav);
 }
 
 menuToggle?.addEventListener("click", () => {
@@ -21,10 +22,10 @@ menuToggle?.addEventListener("click", () => {
     isOpen ? "فتح القائمة" : "إغلاق القائمة",
   );
   document.body.classList.toggle("menu-open", !isOpen);
-
-  isOpen
-    ? bodyScrollLockUpgrade.enableBodyScroll(document.body)
-    : bodyScrollLockUpgrade.disableBodyScroll(document.body);
+  bodyScrollLockUpgrade.disableBodyScroll(siteNav);
+  // isOpen
+  //   ? bodyScrollLockUpgrade.enableBodyScroll(document.body)
+  //   : bodyScrollLockUpgrade.disableBodyScroll(document.body);
 });
 
 siteNav?.querySelectorAll("a").forEach((link) => {
