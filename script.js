@@ -9,7 +9,6 @@ function closeMenu() {
   menuToggle?.setAttribute("aria-expanded", "false");
   menuToggle?.setAttribute("aria-label", "فتح القائمة");
   document.body.classList.remove("menu-open");
-  bodyScrollLockUpgrade.enableBodyScroll(siteNav);
 }
 
 menuToggle?.addEventListener("click", () => {
@@ -22,10 +21,6 @@ menuToggle?.addEventListener("click", () => {
     isOpen ? "فتح القائمة" : "إغلاق القائمة",
   );
   document.body.classList.toggle("menu-open", !isOpen);
-  bodyScrollLockUpgrade.disableBodyScroll(siteNav);
-  // isOpen
-  //   ? bodyScrollLockUpgrade.enableBodyScroll(document.body)
-  //   : bodyScrollLockUpgrade.disableBodyScroll(document.body);
 });
 
 siteNav?.querySelectorAll("a").forEach((link) => {
@@ -134,7 +129,7 @@ function updateWhatsAppLinks() {
     else if (link) {
       link.href = "#contact";
       link.addEventListener("click", (event) => {
-        if (WHATSAPP_NUMBER === "00201520107142") {
+        if (WHATSAPP_NUMBER === "201520107142") {
           event.preventDefault();
           document
             .querySelector("#contact")
