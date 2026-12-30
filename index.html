@@ -1,0 +1,609 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#9A3831" />
+    <meta
+      name="description"
+      content="أكاديمية بيان لتعليم القرآن الكريم واللغة العربية للأطفال السودانيين المغتربين."
+    />
+    <title>أكاديمية بيان | نبني العلم، وننمّي البيان</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Rubik:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- https://github.com/rick-liruixin/body-scroll-lock-upgrade -->
+    <script src="https://cdn.jsdelivr.net/gh/rick-liruixin/body-scroll-lock-upgrade@v1.1.0/lib/index.umd.js"></script>
+    <script src="script.js" async></script>
+
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">انتقل إلى المحتوى</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#home" aria-label="أكاديمية بيان - الرئيسية">
+          <span class="brand-mark" aria-hidden="true"
+            ><img src="./assets/images/light_logo.png" alt="bayan logo"
+          /></span>
+          <!-- <span class="brand-copy"
+            ><strong>أكاديمية بيان</strong
+            ><small>نبني العلم، وننمّي البيان</small></span
+          > -->
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="فتح القائمة"
+          aria-expanded="false"
+          aria-controls="siteNav"
+        >
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="site-nav" id="siteNav" aria-label="القائمة الرئيسية">
+          <a href="#about">من نحن</a>
+          <a href="#programs">برامجنا</a>
+          <a href="#method">منهجيتنا</a>
+          <a href="#faq">الأسئلة الشائعة</a>
+          <a href="#contact">تواصل معنا</a>
+          <a class="nav-cta" href="#contact">احجز حصة تجريبية</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero section" id="home">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow"
+              ><span class="eyebrow-dot"></span> تعليم عن بُعد للأطفال
+              السودانيين</span
+            >
+            <h1>طفلك بيتكلم عربي،<br /><em>لكن ما بعرف يقرأ؟</em></h1>
+            <p class="hero-lead">
+              في أكاديمية بيان بنساعد طفلك يتعلم قراءة العربية، ويتقرب من القرآن
+              الكريم، بخطوات بسيطة وممتعة تناسب مستواه.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#contact"
+                >احجز حصة تجريبية <span aria-hidden="true">←</span></a
+              >
+              <a class="button button-quiet" href="#programs">اكتشف برامجنا</a>
+            </div>
+            <div class="hero-note">
+              <span class="note-icon" aria-hidden="true">✦</span>
+              <span>كل طفل عنده نقطة بداية مختلفة… ونحن بنبدأ من حيث هو.</span>
+            </div>
+          </div>
+
+          <div
+            class="hero-art"
+            aria-label="رسم توضيحي لطفل يتعلم العربية والقرآن عبر الإنترنت"
+          >
+            <div class="art-orbit orbit-one"></div>
+            <div class="art-orbit orbit-two"></div>
+            <div class="art-spark spark-one">✦</div>
+            <div class="art-spark spark-two">✧</div>
+            <div class="lesson-window">
+              <div class="window-top">
+                <span></span><span></span><span></span><b>درس اليوم</b>
+              </div>
+              <div class="lesson-screen">
+                <div class="screen-label">حصة اللغة العربية</div>
+                <div class="arabic-letter">ب</div>
+                <div class="letter-dots"><i></i><i></i><i></i></div>
+                <div class="screen-caption">بـ ... بَ ... بُ ... بِ</div>
+              </div>
+              <div class="lesson-bottom">
+                <div class="teacher-avatar">م</div>
+                <div>
+                  <strong>نتعلّم خطوة خطوة</strong><small>معلمتك في بيان</small>
+                </div>
+                <span class="live-pill"><i></i> مباشر</span>
+              </div>
+            </div>
+            <div class="floating-book">
+              <span>﷽</span><strong>القرآن الكريم</strong
+              ><small>بالمحبة والصبر</small>
+            </div>
+            <div class="floating-sticker">رحلة تعلّم<br /><b>جميلة</b></div>
+          </div>
+        </div>
+        <div class="hero-decoration" aria-hidden="true"></div>
+      </section>
+
+      <section class="trust-strip">
+        <div class="container trust-items">
+          <div><span class="trust-icon">⌂</span><span>حصص أونلاين</span></div>
+          <div>
+            <span class="trust-icon">♡</span><span>تعليم بالصبر والتشجيع</span>
+          </div>
+          <div>
+            <span class="trust-icon">✎</span><span>مراعاة مستوى كل طفل</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="container about-grid">
+          <div class="section-art about-art">
+            <div class="about-card">
+              <span class="ornament">۞</span>
+              <p>خيركم من تعلّم<br />القرآن وعلّمه</p>
+              <small>بداية صغيرة… وأثر كبير</small>
+            </div>
+            <span class="about-bubble bubble-a">العربية</span>
+            <span class="about-bubble bubble-b">القرآن</span>
+          </div>
+          <div class="section-copy">
+            <span class="eyebrow">حكاية بيان</span>
+            <h2>أكاديمية بيان…<br /><em>بداية مختلفة لطفلك</em></h2>
+            <p>
+              عارفين إن أطفالنا المغتربين ممكن يتكلموا ويفهموا اللهجة السودانية،
+              لكن يواجهوا صعوبة في قراءة العربية أو التعامل مع اختلاف اللهجات.
+            </p>
+            <p>
+              عشان كدا في بيان بنوفر بيئة تعليمية قريبة من الطفل، بنراعي مستواه،
+              وبنساعده يبني أساسه في اللغة العربية والقرآن الكريم بالتدريج.
+            </p>
+            <div class="signature">نبني العلم، وننمّي البيان.</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section programs-section" id="programs">
+        <div class="container">
+          <div class="section-heading centered">
+            <span class="eyebrow">ماذا سيتعلّم طفلك؟</span>
+            <h2>برامجنا التعليمية</h2>
+            <p>مساران متكاملان لبناء أساس قوي في العربية والقرآن.</p>
+          </div>
+
+          <div
+            class="program-tabs"
+            role="tablist"
+            aria-label="البرامج التعليمية"
+          >
+            <button
+              class="program-tab is-active"
+              id="tab-arabic"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              aria-controls="panel-arabic"
+            >
+              اللغة العربية
+            </button>
+            <button
+              class="program-tab"
+              id="tab-quran"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-quran"
+              tabindex="-1"
+            >
+              القرآن الكريم
+            </button>
+          </div>
+
+          <div
+            class="program-panel"
+            id="panel-arabic"
+            role="tabpanel"
+            aria-labelledby="tab-arabic"
+          >
+            <div class="program-visual arabic-visual">
+              <span class="visual-kicker">خطوة خطوة</span
+              ><span class="big-letter">ض</span
+              ><span class="visual-word">حروف · كلمات · قراءة · قواعد نحو</span>
+            </div>
+            <div class="program-content">
+              <span class="program-number">01 / اللغة العربية</span>
+              <h3>من معرفة الحرف إلى قراءة الكلمة ثم قواعد النحو</h3>
+              <p>
+                بنبدأ من الأساس، ونساعد الطفل يربط بين شكل الحرف وصوته وطريقة
+                نطقه الصحيحة.
+              </p>
+              <ul class="check-list">
+                <li>التعرّف على الحروف وأشكالها.</li>
+                <li>تمييز أصوات الحروف ومخارجها.</li>
+                <li>تكوين المقاطع وقراءة الكلمات.</li>
+                <li>التدرّج في قراءة السطور والنصوص.</li>
+                <li>أساسيات القواعد النحوية والإملائية (المستوى الثاني).</li>
+              </ul>
+            </div>
+          </div>
+
+          <div
+            class="program-panel"
+            id="panel-quran"
+            role="tabpanel"
+            aria-labelledby="tab-quran"
+            hidden
+          >
+            <div class="program-visual quran-visual">
+              <span class="visual-kicker">بالمحبة والصبر</span
+              ><span class="big-letter quran-letter">۞</span
+              ><span class="visual-word">تلاوة · حفظ · مراجعة</span>
+            </div>
+            <div class="program-content">
+              <span class="program-number">02 / القرآن الكريم</span>
+              <h3>نبني علاقة جميلة مع القرآن</h3>
+              <p>
+                بنبدأ بالفاتحة وجزء عمّ، وبنراعي قدرة الطفل على الحفظ والمراجعة
+                دون استعجال.
+              </p>
+              <ul class="check-list">
+                <li>تصحيح التلاوة والنطق.</li>
+                <li>الحفظ بالتكرار والتلقين.</li>
+                <li>مراجعة المحفوظ السابق في كل حصة.</li>
+                <li>التدرّج من الكلمة إلى الآية ثم السورة.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section method-section" id="method">
+        <div class="container">
+          <div class="section-heading centered">
+            <span class="eyebrow">طريقتنا في التعليم</span>
+            <h2>كل طفل عنده نقطة بداية مختلفة</h2>
+            <p>
+              ما بنقارن طفل بطفل، وما بنفترض إن كل الأطفال عندهم نفس المستوى.
+            </p>
+          </div>
+          <div class="steps-grid">
+            <article class="step-card">
+              <span class="step-icon">١</span>
+              <h3>نفهم مستواه</h3>
+              <p>نتعرّف على المهارات الموجودة والجوانب المحتاجة دعم.</p>
+            </article>
+            <article class="step-card">
+              <span class="step-icon">٢</span>
+              <h3>نبني الأساس</h3>
+              <p>نبدأ من النقطة المناسبة ليه، ونثبت المعلومة بالتكرار.</p>
+            </article>
+            <article class="step-card">
+              <span class="step-icon">٣</span>
+              <h3>نتقدّم بالتدريج</h3>
+              <p>نضيف مهارات جديدة بعد مراجعة وفهم الخطوات السابقة.</p>
+            </article>
+            <article class="step-card">
+              <span class="step-icon">٤</span>
+              <h3>نشجّع ونراجع</h3>
+              <p>نحتفل بالتقدم الصغير ونساعد الطفل يكتسب الثقة.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section schedule-section">
+        <div class="container schedule-grid">
+          <div class="section-copy">
+            <span class="eyebrow">تجربة تعليمية مريحة</span>
+            <h2>كيف بتكون الحصص<br /><em>في أكاديمية بيان؟</em></h2>
+            <p>جدول واضح ووقت مناسب يساعد الطفل يتعلم باستمرار من أي مكان.</p>
+            <a class="text-link" href="#contact"
+              >ابدأ مع بيان <span aria-hidden="true">←</span></a
+            >
+          </div>
+          <div class="schedule-card">
+            <div class="schedule-row">
+              <span class="schedule-icon">⌘</span>
+              <div>
+                <strong>حصص أونلاين</strong><small>يتعلم طفلك من البيت</small>
+              </div>
+            </div>
+            <div class="schedule-row">
+              <span class="schedule-icon">٢</span>
+              <div>
+                <strong>حصتان في الأسبوع</strong
+                ><small>حصة لغة عربية وحصة قرآن</small>
+              </div>
+            </div>
+            <div class="schedule-row">
+              <span class="schedule-icon">٣٠</span>
+              <div>
+                <strong>٣٠ دقيقة للحصة</strong
+                ><small>وقت مناسب للتركيز والتفاعل</small>
+              </div>
+            </div>
+            <div class="schedule-row">
+              <span class="schedule-icon">↺</span>
+              <div>
+                <strong>مراجعة قبل الجديد</strong
+                ><small>نراجع السابق ثم ننتقل لخطوة جديدة</small>
+              </div>
+            </div>
+            <div class="trial-note">
+              <span>✦</span>
+              <div>
+                <strong>الحصة التجريبية متاحة</strong
+                ><small>تعرّفوا على طريقة بيان قبل البدء.</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section why-section">
+        <div class="container why-grid">
+          <div class="section-heading">
+            <span class="eyebrow">لماذا بيان؟</span>
+            <h2>تعليم يفهم طفلك<br /><em>ويحترم هويته</em></h2>
+            <p>
+              نقرّب المسافة بين الطفل واللغة والقرآن، ونراعي خلفيته اللغوية
+              والثقافية.
+            </p>
+          </div>
+          <div class="why-list">
+            <div>
+              <span>✓</span>
+              <p>
+                <strong>فهم اللهجة السودانية</strong
+                ><small>نراعي لغة الطفل وطريقة تواصله.</small>
+              </p>
+            </div>
+            <div>
+              <span>✓</span>
+              <p>
+                <strong>التعلّم حسب المستوى</strong
+                ><small>كل طفل يتقدم بالسرعة والخطوات المناسبة ليه.</small>
+              </p>
+            </div>
+            <div>
+              <span>✓</span>
+              <p>
+                <strong>التكرار والتشجيع</strong
+                ><small>نثبت المعلومة ونبني ثقة الطفل بنفسه.</small>
+              </p>
+            </div>
+            <div>
+              <span>✓</span>
+              <p>
+                <strong>العربية والقرآن معاً</strong
+                ><small>نبني مهارات القراءة ونقوّي الصلة بكتاب الله.</small>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section faq-section" id="faq">
+        <div class="container faq-container">
+          <div class="section-heading centered">
+            <span class="eyebrow">هل لديك سؤال؟</span>
+            <h2>أسئلة بتهم أولياء الأمور</h2>
+            <p>جمعنا ليكم إجابات عن أكثر الأسئلة الشائعة.</p>
+          </div>
+          <div class="faq-list">
+            <article class="faq-item">
+              <h3>
+                <button
+                  class="faq-question"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="faq-1"
+                >
+                  هل بيان مناسبة لطفل ما بعرف الحروف؟<span class="faq-chevron"
+                    >⌄</span
+                  >
+                </button>
+              </h3>
+              <div class="faq-answer" id="faq-1" hidden>
+                <p>
+                  نعم، بنبدأ مع الطفل من المستوى المناسب ليه، حتى لو كانت دي أول
+                  مرة يتعرف فيها على الحروف.
+                </p>
+              </div>
+            </article>
+            <article class="faq-item">
+              <h3>
+                <button
+                  class="faq-question"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="faq-2"
+                >
+                  هل ممكن طفلي ينضم لو بفهم اللهجة السودانية بس؟<span
+                    class="faq-chevron"
+                    >⌄</span
+                  >
+                </button>
+              </h3>
+              <div class="faq-answer" id="faq-2" hidden>
+                <p>
+                  أكيد. بنراعي خلفية الطفل اللغوية، وبنساعده ينتقل تدريجياً من
+                  الفهم والكلام إلى القراءة والكتابة.
+                </p>
+              </div>
+            </article>
+            <article class="faq-item">
+              <h3>
+                <button
+                  class="faq-question"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="faq-3"
+                >
+                  هل الحصص أونلاين؟<span class="faq-chevron">⌄</span>
+                </button>
+              </h3>
+              <div class="faq-answer" id="faq-3" hidden>
+                <p>
+                  نعم، جميع الحصص تتم أونلاين، وده بيسهّل على الأطفال السودانيين
+                  في الخارج المشاركة من أي مكان.
+                </p>
+              </div>
+            </article>
+            <article class="faq-item">
+              <h3>
+                <button
+                  class="faq-question"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="faq-4"
+                >
+                  كم مدة الحصة وعدد الحصص؟<span class="faq-chevron">⌄</span>
+                </button>
+              </h3>
+              <div class="faq-answer" id="faq-4" hidden>
+                <p>
+                  في الأسبوع حصتان: حصة للغة العربية وحصة للقرآن الكريم، ومدة كل
+                  حصة ٣٠ دقيقة.
+                </p>
+              </div>
+            </article>
+            <article class="faq-item">
+              <h3>
+                <button
+                  class="faq-question"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="faq-5"
+                >
+                  هل في حصة تجريبية؟<span class="faq-chevron">⌄</span>
+                </button>
+              </h3>
+              <div class="faq-answer" id="faq-5" hidden>
+                <p>
+                  نعم، يمكنكم التواصل معنا لحجز حصة تجريبية والتعرّف على طريقة
+                  التعليم.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-section">
+        <div class="container cta-inner">
+          <div>
+            <span class="eyebrow eyebrow-light">خطوة صغيرة اليوم</span>
+            <h2>خلّي رحلة طفلك مع العربية<br />والقرآن تبدأ مع بيان.</h2>
+            <p>نبني معاً أساساً جميلاً لمستقبل طفلك.</p>
+          </div>
+          <a class="button button-light" href="#contact"
+            >احجز حصتك التجريبية <span aria-hidden="true">←</span></a
+          >
+          <span class="cta-ornament" aria-hidden="true">۞</span>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="container contact-grid">
+          <div class="section-copy">
+            <span class="eyebrow">نحن قريبون منك</span>
+            <h2>خلّينا نبدأ<br /><em>رحلة طفلك مع بيان</em></h2>
+            <p>
+              أرسل لينا بياناتك، وحنفتح ليك واتساب برسالة جاهزة عشان نتواصل معاك
+              بخصوص الحصة التجريبية.
+            </p>
+            <a
+              class="whatsapp-link"
+              id="directWhatsapp"
+              href="#"
+              target="_blank"
+              rel="noopener"
+              >تواصل معنا عبر واتساب <span>↗</span></a
+            >
+          </div>
+          <form class="contact-form" id="contactForm" novalidate>
+            <label for="parentName">اسم ولي الأمر</label>
+            <input
+              id="parentName"
+              name="parentName"
+              type="text"
+              placeholder="اكتب اسمك"
+              required
+              minlength="2"
+            />
+            <small class="field-error" id="nameError"></small>
+
+            <label for="childAge">عمر الطفل</label>
+            <input
+              id="childAge"
+              name="childAge"
+              type="number"
+              min="3"
+              max="18"
+              placeholder="عمر الطفل بالسنوات"
+              required
+            />
+            <small class="field-error" id="ageError"></small>
+
+            <label for="program">البرنامج المهتم به</label>
+            <select id="program" name="program" required>
+              <option value="">اختر البرنامج</option>
+              <option value="اللغة العربية">اللغة العربية</option>
+              <option value="القرآن الكريم">القرآن الكريم</option>
+              <option value="البرنامجين معاً">البرنامجين معاً</option>
+            </select>
+            <small class="field-error" id="programError"></small>
+
+            <label for="parentPhone">رقم واتساب للتواصل</label>
+            <input
+              id="parentPhone"
+              name="parentPhone"
+              type="tel"
+              placeholder="مثال: +20..."
+              required
+            />
+            <small class="field-error" id="phoneError"></small>
+
+            <button class="button button-primary form-submit" type="submit">
+              إرسال طلب الحصة التجريبية <span aria-hidden="true">←</span>
+            </button>
+            <p class="form-hint" id="formMessage" aria-live="polite">
+              بالضغط على إرسال، ستُفتح محادثة واتساب لإكمال التواصل.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <a class="brand footer-brand" href="#home">
+          <span class="brand-mark"
+            ><img src="./assets/images/dark-logo.png" alt="bayan logo"
+          /></span>
+          <span class="brand-copy"
+            ><strong>أكاديمية بيان</strong
+            ><small>نبني العلم، وننمّي البيان</small></span
+          >
+        </a>
+        <p>نرافق طفلك في رحلة تعلّم العربية والقرآن، خطوة بخطوة.</p>
+        <div class="footer-links">
+          <a href="#about">من نحن</a><a href="#programs">برامجنا</a
+          ><a href="#faq">الأسئلة الشائعة</a><a href="#contact">تواصل معنا</a>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span id="year"></span> أكاديمية بيان. جميع الحقوق محفوظة.</span
+        ><a href="#home">العودة للأعلى ↑</a>
+      </div>
+    </footer>
+
+    <a
+      class="floating-whatsapp"
+      id="floatingWhatsapp"
+      href="#"
+      target="_blank"
+      rel="noopener"
+      aria-label="تواصل مع أكاديمية بيان عبر واتساب"
+      >واتساب</a
+    >
+  </body>
+</html>
